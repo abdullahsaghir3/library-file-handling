@@ -12,7 +12,7 @@ void loadBooks() {
     ifstream file("books.txt");
     string id, issued;
     Book b;
-    while (bookCount < MAX_BOOKS && getline(file, id, '|')) {
+    while (bookCount < MAX_BOOKS && getline(file, id, '|')) {  // '|' delimiter
         getline(file, b.title, '|');
         getline(file, b.author, '|');
         getline(file, issued, '|');
